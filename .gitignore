@@ -1,0 +1,17 @@
+
+.vs/
+bin/
+bin-int/
+obj/
+Debug/
+Release/
+x64/
+Win32/
+
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+OpenGL_Info.txt
+*.log
