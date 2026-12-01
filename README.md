@@ -1,4 +1,19 @@
-# TDE - Computação Gráfica - Lista de Exercícios 1
+# TDE1-CG — Cenas 3D com OpenGL 4.6 (Lista de Exercícios 1)
+
+Conjunto de quatro cenas interativas em 3D desenvolvidas em **C++20** e **OpenGL 4.6** para o Trabalho Discente Efetivo (TDE 1) da disciplina de Computação Gráfica — Ciência da Computação (URI).
+
+## Objetivo
+
+Aplicar fundamentos de renderização 3D em tempo real sobre a arquitetura do motor `BaseAppOGL`, cobrindo primitivas geométricas, transformações hierárquicas, animações contínuas, iluminação de Phong, mapeamento de texturas (incluindo *texture atlas*) e carregamento dinâmico de malhas a partir de arquivo.
+
+## Tecnologias utilizadas
+
+- **Linguagens:** C++20, C, GLSL
+- **Gráficos e janelas:** OpenGL 4.6, GLFW, GLEW, GLM
+- **Recursos e UI:** Assimp, FreeType, Dear ImGui, `stb_image`
+- **Build:** Visual Studio / MSBuild (Windows x64)
+
+## Visão geral da implementação
 
 Os quatro exercícios foram implementados como **cenas do BaseAppOGL** (o projeto desenvolvido em aula),
 seguindo o procedimento do PDF "Criando uma nova cena na Aplicação Base": uma pasta por cena em
